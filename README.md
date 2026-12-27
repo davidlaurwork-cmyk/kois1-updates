@@ -1,0 +1,7 @@
+# KoiS1 updates
+
+Update files for the KoiS1 console. A KoiS1 with its hard disk set up downloads them by itself, so there is nothing to do here.
+
+`update.txt` lists the newest version and the SHA-256 of each file. Files are stored in pieces of 45 MB.
+
+KoiS1 contains open-source software, among it Linux and Mesa from Ubuntu 24.04 (source: https://packages.ubuntu.com), Cemu 2.6 (https://github.com/cemu-project/Cemu, MPL 2.0), cage (https://github.com/cage-kiosk/cage) and BusyBox (https://busybox.net). Each part keeps its own licence.
