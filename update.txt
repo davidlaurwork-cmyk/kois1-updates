@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	305	3.5
+KOIS1UPDATE	1	306	3.6
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	c307a62fa0417dd3155b040fc03b73ecda53458412403641f747746826a269b9	5443797
-F	kois1-vm.img	0ea022188192c7f97e67f31701a83f64d1e3e51daa470e5cbc16fdc56d9c6ea7	5276082
-F	entries.cfg	ce4797c3f05e42b1eb793e131bebd9a52a8d2a9dd602c769421be70415156437	2957
-F	plus.sfs	b880cbb62845928e339e84d91cd4cd9def40078b48668a4dc7895dd6c28438f9	332455936
-N	Copy a USB stick to the hard disk in Settings, Storage. Fixed: after pulling out a USB stick, saves were not kept until the next start.
+F	kois1.img	6ec2a7355993cbf8e278b0b66c77f8943c39bfb10aeea64ce274bd872f29ac6b	5448495
+F	kois1-vm.img	c21bcbef81ec8e1414f45f29273bcc05b226a3596f3fec2e8a5c574ee8e1a3c0	5281462
+F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
+F	plus.sfs	811760dd9a7a7517ffd852433e32ccc9e3d09692b69d095d6df3481973188879	332455936
+N	Much faster in VirtualBox: KoiS1 no longer waits for slow clock and disc chips. The download circle shows the right amount.
