@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	316	3.16
+KOIS1UPDATE	1	317	3.17
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	54a39a087ffe8d53a62d9be3c130ebea0bfb27d26c45ace8a1ebcc6807caa3df	5963576
-F	kois1-vm.img	26ebdd7fe5a2d2fdb9a3b62286332ff717c7ec735cd5dbde52e5202a45242b55	5760062
+F	kois1.img	68134768edbf9c27a51c35cc79cbd746ae33a192a95c76c27774501644e188d9	5965652
+F	kois1-vm.img	bee4ad347f9bcb2f11c663869f01569d41e525030422f9cfafb21c5174a0668d	5761945
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
-N	You can now add the update and the extra content (DLC) of your Wii U games. Put them on your store at fakedrain.com/portal, then download them here.
+N	New in the menu of every game: Check for update. Press Options on a game, or the three dots. Updates and DLC you put on your store are found there, and are no longer shown in the store itself.
