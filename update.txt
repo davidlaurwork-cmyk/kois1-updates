@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	302	3.2
+KOIS1UPDATE	1	303	3.3
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	873298cabd2339f6a357b4858ef498c965b39f8005b2ec2ffe26200a616e7d89	5435263
-F	kois1-vm.img	11098ba2d9093e9d799979ba6f6f7076c711789fe6cf436e0ca65c24f2c4ad23	5268387
+F	kois1.img	a66300ea2b3f1dacafa540d6841a8bbd739a0b97ce7f53aded7901ff9cf27a22	5435659
+F	kois1-vm.img	62d0aab507e335d1e884372d2d0b4e777fe337aa8aee6d1430e9bc9549b74326	5268704
 F	entries.cfg	ce4797c3f05e42b1eb793e131bebd9a52a8d2a9dd602c769421be70415156437	2957
-F	plus.sfs	22d2799e9d35b00be1d5a604d43ef36b98cd0cce23289c43b00ce76fcb01ef3d	332455936
-N	A new keyboard on the screen, the KoiS1 logo for Koi Network, and a PIN or passcode for each user (Settings, Users and Accounts, Security).
+F	plus.sfs	b880cbb62845928e339e84d91cd4cd9def40078b48668a4dc7895dd6c28438f9	332455936
+N	A KoiS1 loading screen when a Wii U or Linux game starts, instead of the emulator window.
