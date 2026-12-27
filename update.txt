@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	312	3.12
+KOIS1UPDATE	1	313	3.13
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	de20fd815f9263957492157bf6ef40a03df052e3f511e2e08ab0a4752b59f174	5955781
-F	kois1-vm.img	509a11cc8cb22f8c2259b658e34e36a012fe44d250342e4684b994d630811e06	5751885
+F	kois1.img	98511f565a3a6028ec1fb5b8c701615ae7da54d1187373c409f7fb1825e22b82	5957553
+F	kois1-vm.img	c8e31b2648c0075303550c15cafd11648fb9fbcb0766b72173555aaf8c7d9aef	5753753
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
-N	Wii U games run more evenly and use less of the processor. The console finds the lowest speed that keeps each game free of dips, and remembers it.
+N	Turning the console off now turns the computer off completely.
