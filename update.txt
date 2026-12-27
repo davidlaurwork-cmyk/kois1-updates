@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	307	3.7
+KOIS1UPDATE	1	308	3.8
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	d80e81b5264bba548d0fac5e62b176924da4b7cf3416d5ec7243c550fd2fbfe4	5475015
-F	kois1-vm.img	abac3290ba68b978c520d06580264bee4786ec32c63c6995b5000fab1b1ca076	5309515
+F	kois1.img	91f6895f85b491ed82d62ded1343d1286b26089e676e49f5240365150b855aea	5837393
+F	kois1-vm.img	2d598db73ed099581c822029e4d886a24b9872f70c4bb593efc8901768c09845	5633237
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
-F	plus.sfs	9a8cea2789c4e7e237f72bb4da1dee311000c2281844ff98acd4dfc19a87a8f2	401444864
-N	Wi-Fi: choose your network in Settings, Network. KoiS1 also starts properly from a USB stick on a real computer.
+F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
+N	Works with NVMe SSDs. Games on a USB stick are copied to the hard disk by themselves. New page: Settings, System, Drivers. Full processor speed in games.
