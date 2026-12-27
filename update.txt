@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	311	3.11
+KOIS1UPDATE	1	312	3.12
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	9e093fdf2b0084a9c15ef8d681fcd7168095a5020dd785575d7676e0764e1c3c	5951883
-F	kois1-vm.img	3e3bac43d095d26b9b587002c1e96d0158fcf412a1e24fc13e3e3a896d153082	5747980
+F	kois1.img	de20fd815f9263957492157bf6ef40a03df052e3f511e2e08ab0a4752b59f174	5955781
+F	kois1-vm.img	509a11cc8cb22f8c2259b658e34e36a012fe44d250342e4684b994d630811e06	5751885
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
-N	The PS button now opens the menu on top of Wii U games, and the game waits. Close a game with Options. New profile page. Rayman Legends and 45 other games can draw fewer points to reach 60 pictures a second.
+N	Wii U games run more evenly and use less of the processor. The console finds the lowest speed that keeps each game free of dips, and remembers it.
