@@ -1,0 +1,64 @@
+# The part of the start-up that belongs to one version of KoiS1. Used by the ISO and by the hard disk.
+# The f_ names are set by whoever reads this file.
+# KoiS1 needs a 64-bit computer. Say so in plain text instead of showing a black screen.
+insmod cpuid
+if [ "$grub_platform" = "pc" ]; then
+  if cpuid -l; then true; else
+    clear
+    echo ""
+    echo "  KoiS1 can not start here, because this machine is 32-bit."
+    echo ""
+    echo "  In VirtualBox:"
+    echo "    1. Turn this machine off."
+    echo "    2. Open Settings, then General."
+    echo "    3. Set the OS to Linux and the version to Other Linux (64-bit)."
+    echo "    4. Start it again."
+    echo ""
+    echo "  On a real PC: the processor is too old for KoiS1."
+    while true; do sleep 60; done
+  fi
+fi
+# On UEFI, use only the firmware's own display driver, otherwise Linux gets the wrong screen size
+if [ "$grub_platform" = "efi" ]; then insmod efi_gop; else insmod all_video; fi
+insmod gfxterm
+loadfont $f_font
+# 1280x720 is exactly what the menu is drawn in, so it is both the sharpest and the fastest
+set gfxmode=1280x720x32,1920x1080x32,1600x900x32,1366x768x32,1360x768x32,1280x800x32,1280x1024x32,1600x1200x32,1152x864x32,1024x768x32,1024x768,auto
+# On UEFI computers the screen is already set up, so leave it alone
+if [ "$grub_platform" = "efi" ]; then set gfxmode=auto; fi
+set gfxpayload=keep
+terminal_output gfxterm
+# Virtual machines get their own, older Linux, because the new one can freeze in VirtualBox
+insmod smbios
+set product=""
+smbios --type 1 --get-string 5 --set product
+set default=pc
+insmod regexp
+if regexp "VirtualBox|VMware|Virtual Machine|Standard PC" "$product"; then set default=vm; fi
+insmod keystatus
+if keystatus --shift; then set timeout_style=menu; set timeout=60; fi
+menuentry "KoiS1 Plus" --id pc {
+  linux $f_vmlinuz quiet loglevel=0 vt.global_cursor_default=0 fbcon=nodefer mitigations=auto console=tty0 kois1.plus $f_sys panic=10
+  initrd $f_kois1
+}
+menuentry "KoiS1 Plus for VirtualBox" --id vm {
+  linux $f_vmlinuz_vm quiet loglevel=0 vt.global_cursor_default=0 fbcon=nodefer mitigations=auto console=tty0 kois1.plus $f_sys panic=10 kois1.safe
+  initrd $f_kois1_vm
+}
+menuentry "KoiS1 Plus, safe graphics (if the screen stays black on a real PC)" --id safe {
+  linux $f_vmlinuz quiet loglevel=0 vt.global_cursor_default=0 fbcon=nodefer mitigations=auto console=tty0 kois1.plus $f_sys panic=10 kois1.safe
+  initrd $f_kois1
+}
+menuentry "KoiS1 Plus for VirtualBox, one processor (slow, if the other one freezes)" --id one {
+  linux $f_vmlinuz_vm quiet loglevel=0 vt.global_cursor_default=0 fbcon=nodefer mitigations=auto console=tty0 kois1.plus $f_sys panic=10 kois1.safe nr_cpus=1
+  initrd $f_kois1_vm
+}
+if [ -n "$old" -a "$old" != "$now" ]; then
+  menuentry "The previous version of KoiS1" --id previous {
+    set now="$old"
+    set test=0
+    set tries=0
+    save_env -f /kois1/env now old test tries failed
+    configfile /kois1/grub.cfg
+  }
+fi
