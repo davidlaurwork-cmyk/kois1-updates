@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	319	3.19
+KOIS1UPDATE	1	320	3.20
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	8fb87eda8acbfbf1147c67aa6b9655b5a18b1b0e4a539d366fc4ca867220058e	6512064
-F	kois1-vm.img	8ce62e7d065d2b80865a520282b29dea6d02d8987bd8844004f07823640e1680	5960536
+F	kois1.img	1e664c1bb4c7772057ce09f977f55002901ab81fa48625e5a3dcedd7a6361a51	6522672
+F	kois1-vm.img	a21f9ad33a65edf8b59be5464171409a0bea5fb002731cc246de011a8cf2b406	5971826
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
-N	A new look for the home menu, with the game picture filling the screen. The store and Koi Network now stand to the left of your games. The whole system has a new font.
+N	A new store: a front page with big pictures, collections, search and sorting, and a new page for each game.
