@@ -1,12 +1,8 @@
-KOIS1UPDATE	1	318	3.18
+KOIS1UPDATE	1	319	3.19
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	5c4fb9a08269f29a794c73ac111e71615d21e2b8f21963f723918ffcd08ef252	6382952
-F	kois1-vm.img	aa070a9f130230dcf7c604d76b359cac356b0d2cbd46c31da947e248f7ad38f9	5831857
+F	kois1.img	8fb87eda8acbfbf1147c67aa6b9655b5a18b1b0e4a539d366fc4ca867220058e	6512064
+F	kois1-vm.img	8ce62e7d065d2b80865a520282b29dea6d02d8987bd8844004f07823640e1680	5960536
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
-N	Sound works on real computers now, over HDMI and from the headphone jack. Choose the output and the microphone in Settings, Sound.
-N	The screen no longer goes black for a moment when a game starts or closes.
-N	Going from one game to another on the home screen is smooth.
-N	Zelda: Breath of the Wild has its own speed settings. It needs update v208.
-N	New look for Options, Check for Update and Downloads. Downloads can be paused.
+N	A new look for the home menu, with the game picture filling the screen. The store and Koi Network now stand to the left of your games. The whole system has a new font.
