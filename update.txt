@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	323	3.23
+KOIS1UPDATE	1	324	3.24
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	6657dd5ea596e720dbd739641e6a596b7faee37563ba5318870017c8df255ae4	6549460
-F	kois1-vm.img	0b9c04b5a996df2aa85abd21519870b8aaedf97f5e2b52f17c455269cc91ebb5	5998019
+F	kois1.img	4cbca733e5d6aaa68071cda5e19d343e6d8ad6547432afb4d59c8b8100891488	6549956
+F	kois1-vm.img	6e6048dc2d7776ee3d1ff3b6cd2bb30083faf21964499d50a5eca40b33643b4c	5998516
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
-N	Koi Network has support: write to us and read the answers on the console. If an account is suspended you see why and until when, and you can send an appeal.
+N	Signing in to Koi Network on this console asks for a code the first time only. After that your password is enough.
