@@ -1,8 +1,8 @@
-KOIS1UPDATE	1	321	3.21
+KOIS1UPDATE	1	322	3.22
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	0a13064e3d6baa2b00986f2bad893a5b7959be25d1596df9aa3536478a31d221	6543806
-F	kois1-vm.img	6baadaa9723054123bcfc1d7779d21ac74e5718de9d6848761055580f7af253d	5992583
+F	kois1.img	568a9d5976b13add2ff195a68839829a7377bd0368a878cb89f8ae4629c46e6b	6545219
+F	kois1-vm.img	cccc565f7622060648348feff4f04b8dae5561c548a76f00fc49d51a6aa20e01	5994060
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
-N	A new white icon for the store.
+N	Ready for safer sign-in: Koi Network will ask for a code from your email or an authenticator app after your password. New accounts need an email address.
