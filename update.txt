@@ -1,9 +1,9 @@
-KOIS1UPDATE	1	327	3.27
+KOIS1UPDATE	1	328	3.28
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	8b53d39c9bd763eaa7b91dfbfe3edc109fccef16a4d5915ce9a57e90157af44a	6567410
-F	kois1-vm.img	9bfb147eb593693268842e6c8f6ec87a8f917896c044ddccb659fc34f0ebc523	6015847
+F	kois1.img	6ef6c7c571db34069488b122649aa5195c687b8fbaa1c84ab9873bee2769fd17	6572671
+F	kois1-vm.img	fd535891a5a64ef31ef764a4ad6d22f91b3d9093e63d5652dde46479c691f7d2	6021328
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
 X	ps3.sfs	73e1c9a4f41bf8f335f24ea6446a1516723a677139442cf667b5ca3410140fb7	86695936
-N	PS3 games can be uploaded in the portal on fakedrain.com, and downloaded from the Store.
+N	USB sticks: games can be in any folder now, and NTFS works. The PS3 system software is downloaded by itself.
