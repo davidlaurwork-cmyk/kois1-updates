@@ -1,9 +1,9 @@
-KOIS1UPDATE	1	330	3.30
+KOIS1UPDATE	1	331	3.31
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	02c1661f8d3cd3aa0f25787fc6c2cd3c7efd7f3e75c180da109dded208de0fc1	6573780
-F	kois1-vm.img	b2987351d14bb267b09d260914981e88f780ff372936ac867e820ed3a071c42d	6022521
+F	kois1.img	0f9f813e679ec30123cdd87d6e1af0b64a33d5ceb45b5c10d86aa4aa0fbd12d1	6576317
+F	kois1-vm.img	c1aabf4b73d5e49404af38b92b3cc6c07ee1e5d2da2d85dc9655ed8fa9c2b251	6025131
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
 X	ps3.sfs	73e1c9a4f41bf8f335f24ea6446a1516723a677139442cf667b5ca3410140fb7	86695936
-N	PS3 games: faster on small computers, and GTA V is drawn with the right settings. A game's Information page shows the processor.
+N	Games: less stutter when something new appears, and faster PS3 games. A game's Information page shows what the processor is used for.
