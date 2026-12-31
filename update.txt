@@ -1,8 +1,9 @@
-KOIS1UPDATE	1	325	3.25
+KOIS1UPDATE	1	326	3.26
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	b061ad7798ae354053c4a6cc1aa7290ab6a7fb80f4099672118c7e3e017d7dbe	6550141
-F	kois1-vm.img	f6796665078713f974a8ae003b48c8c59a3c70593b702eb90f83dd41378549de	5998654
+F	kois1.img	c0e247fc8507ed8dc285b33c66c030c4fbd5edb0a4f2b15209e6438e90cbfdd5	6566628
+F	kois1-vm.img	480cdc1e91551eef5aa1f93239812742e499a25b3840939bcfc2f6a24bbf15d0	6014964
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
-N	The page for a suspended account looks right, and suspended accounts are hidden from everybody else on Koi Network.
+X	ps3.sfs	73e1c9a4f41bf8f335f24ea6446a1516723a677139442cf667b5ca3410140fb7	86695936
+N	PS3 games work now, from a USB stick. Turn it on in Settings, Storage, PS3 Games.
