@@ -1,9 +1,9 @@
-KOIS1UPDATE	1	333	3.33
+KOIS1UPDATE	1	334	3.34
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	ee60c9d70fea726f9c50e53018b72243bdef23abe56338d079d51f3ee92fdbc3	6582270
-F	kois1-vm.img	d36b74028b34019ef6d0a43e9efb7969d8b45b27368825bf26821c75477e4f7f	6031174
+F	kois1.img	fab14601c55895a80c09ce0251c834c6bb0d8eb284326f3ba9ffa9d1c0e50a35	9027135
+F	kois1-vm.img	ad5ff970c0f626d7327a3b35096fbd6b7f6048c9c6720993d3cf916c9f7ce0f6	8476755
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
 X	ps3.sfs	73e1c9a4f41bf8f335f24ea6446a1516723a677139442cf667b5ca3410140fb7	86695936
-N	Wii U games have sound now. Test games are in a folder on the home screen, and you can move games in and out of it.
+N	Your own backgrounds for the home menu, sharper game pictures, menu music while a game is paused, and no lost signal when a game starts
