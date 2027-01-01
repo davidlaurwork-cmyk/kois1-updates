@@ -1,9 +1,10 @@
-KOIS1UPDATE	1	334	3.34
+KOIS1UPDATE	1	335	3.35
 F	vmlinuz	6519d9d01a2995ae4ebd99cd553ae567d9e1eda9ed7a41869d6bca32cd4389ca	17095048
 F	vmlinuz-vm	fd1bce36d1f445baf7e5c93bf05c0eb33ae48889dddc099401f7c7f3a90ceb65	15145352
-F	kois1.img	fab14601c55895a80c09ce0251c834c6bb0d8eb284326f3ba9ffa9d1c0e50a35	9027135
-F	kois1-vm.img	ad5ff970c0f626d7327a3b35096fbd6b7f6048c9c6720993d3cf916c9f7ce0f6	8476755
+F	kois1.img	a9d90cff614aae9b514186d47cfc0be3ca14fc92a0ff2cf662f79702e266c722	9045882
+F	kois1-vm.img	9f287b6baf5506fc78c0a644f86461002199e721ab70af8c55378853b24a305a	8495331
 F	entries.cfg	aed06f7da5051c1ed13e5ef5333f83b2901613c9b8fa6be406e80109ceeb24cb	3362
 F	plus.sfs	681b884ef3439a00711a2de519f9089341c91abd6e75d470186603a749d973ab	361504768
 X	ps3.sfs	73e1c9a4f41bf8f335f24ea6446a1516723a677139442cf667b5ca3410140fb7	86695936
-N	Your own backgrounds for the home menu, sharper game pictures, menu music while a game is paused, and no lost signal when a game starts
+X	desk.sfs	b8746c2846e8d7cef1a2e5a712482a24bfcb2afb8137bbc447544aa61879c442	76697600
+N	Discord on the console, a new bar when you press the PS button, and a store sorted by brand
